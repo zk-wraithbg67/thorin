@@ -24,6 +24,10 @@ export const input = recipe({
           transform: 'translateY(-1px)',
           filter: 'brightness(1.05)',
         },
+        '&:active': {
+          transform: 'translateY(0px)',
+          filter: 'brightness(1)',
+        },
         '&::before': {
           content: '',
           width: vars.space['4.5'],
