@@ -5,5 +5,5 @@ export type Snippet = Omit<
   Optional<PlayroomSnippets[number], 'group'>,
   'code'
 > & {
-  code: React.ReactElement
+  code: React.ReactElement | string
 }
